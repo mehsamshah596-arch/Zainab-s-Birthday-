@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d2b">
+<title>For Zainab ✨ A Moonlit Birthday</title>
+<style>
+  :root { --night:#080d2b; --deep:#101b49; --lav:#d9c8ff; --pink:#ffc9e8; --gold:#ffe7a8; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body {
+    margin:0; min-height:100vh; color:#fff; font-family:Georgia, 'Times New Roman', serif;
+    background:radial-gradient(ellipse at 50% 10%, #27356f 0%, #111a46 35%, #080d2b 75%);
+    overflow-x:hidden;
+  }
+  .stars,.stars:before,.stars:after { position:fixed; inset:0; pointer-events:none; content:""; z-index:0;
+    background-image:radial-gradient(2px 2px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 72% 24%,#fff 98%,transparent),radial-gradient(2px 2px at 88% 62%,#ffe8b5 98%,transparent),radial-gradient(1px 1px at 32% 71%,#fff 98%,transparent),radial-gradient(1px 1px at 53% 11%,#fff 98%,transparent),radial-gradient(2px 2px at 8% 83%,#d9c8ff 98%,transparent),radial-gradient(1px 1px at 94% 9%,#fff 98%,transparent);
+    background-size:370px 310px; animation:twinkle 5s ease-in-out infinite alternate; opacity:.8; }
+  .stars:before { transform:translate(80px,50px); opacity:.5; animation-duration:7s; }
+  .stars:after { transform:translate(-45px,100px); opacity:.35; animation-duration:9s; }
+  @keyframes twinkle { from{opacity:.25} to{opacity:.95} }
+  .sparkle { position:fixed; color:#ffe7a8; font-size:16px; pointer-events:none; z-index:1; animation:float 7s linear infinite; opacity:0; }
+  @keyframes float { 0%{transform:translateY(105vh) rotate(0);opacity:0} 12%{opacity:.9} 90%{opacity:.7} 100%{transform:translateY(-15vh) rotate(220deg);opacity:0} }
+  main { position:relative; z-index:2; width:min(920px,92%); margin:auto; padding:34px 0 70px; text-align:center; }
+  .eyebrow { color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font:11px Arial,sans-serif; }
+  .moon-wrap { height:180px; display:grid; place-items:center; margin:12px 0 0; }
+  .moon { width:118px;height:118px;border-radius:50%; background:radial-gradient(circle at 32% 28%,#fffbe5,#ffe9ac 48%,#e8c879 78%);
+    box-shadow:0 0 28px #ffe9ac,0 0 75px #ffe9ac66,0 0 130px #b6c8ff55; animation:moonfloat 5s ease-in-out infinite; }
+  @keyframes moonfloat { 50%{transform:translateY(-9px)} }
+  h1 { font-size:clamp(42px,9vw,82px); line-height:1; margin:14px 0; font-weight:normal; color:#fff3d4; text-shadow:0 0 24px #e6cfff88; }
+  .subtitle { color:#e4dcff; font-size:clamp(16px,3vw,21px); line-height:1.6; }
+  .name { color:var(--pink); font-style:italic; }
+  .button { display:inline-block; margin:25px 8px 8px; padding:14px 24px; border:1px solid #ffe7c9a8; border-radius:999px;
+    color:#1b1740; background:linear-gradient(110deg,#ffe9b8,#f5c9e8,#d8d0ff); font: bold 14px Arial,sans-serif;
+    cursor:pointer; box-shadow:0 0 25px #e7c8ff55; transition:.25s; }
+  .button:hover { transform:translateY(-3px) scale(1.03); box-shadow:0 0 35px #ffe7c988; }
+  .card { margin:30px auto; padding:clamp(22px,5vw,42px); max-width:760px; border:1px solid #e8d9ff55; border-radius:26px;
+    background:linear-gradient(145deg,#ffffff12,#b8c5ff0b); backdrop-filter:blur(8px); box-shadow:0 18px 60px #02061766; }
+  h2 { color:var(--gold); font-weight:normal; font-size:clamp(25px,5vw,34px); margin:0 0 18px; }
+  p { line-height:1.85; font-size:17px; color:#f0edff; }
+  .poem { color:#ffe5f2; font-style:italic; font-size:19px; line-height:2; }
+  .divider { color:#ffe7a8; letter-spacing:.5em; margin:22px 0; }
+  .ocean { position:relative; height:190px; margin:35px -4.4vw -70px; overflow:hidden; background:linear-gradient(180deg,transparent,#0b2b58 45%,#061a3a); }
+  .reflection { position:absolute; width:160px;height:150px;left:calc(50% - 80px);top:-12px;
+    background:linear-gradient(180deg,#ffeab866,transparent); filter:blur(14px); opacity:.7; }
+  .wave { position:absolute; left:-10%; width:120%; height:100px; border-radius:48% 52% 0 0; background:#17436d99; top:70px; animation:wave 8s ease-in-out infinite alternate; }
+  .wave.two { top:96px; background:#0b3158cc; animation-duration:11s; animation-direction:alternate-reverse; }
+  @keyframes wave { to{transform:translateX(4%) translateY(-9px) scaleY(1.15)} }
+  .hidden-letter { display:none; animation:appear .8s ease both; }
+  .hidden-letter.show { display:block; }
+  @keyframes appear { from{opacity:0;transform:translateY(15px)} to{opacity:1;transform:translateY(0)} }
+  footer { color:#c8c8ed; font:12px Arial,sans-serif; letter-spacing:.12em; margin-top:35px; }
+  @media(max-width:520px){ .moon-wrap{height:150px}.moon{width:95px;height:95px} p{font-size:16px}.poem{font-size:17px} }
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<script>
+  for(let i=0;i<24;i++){const s=document.createElement('span');s.className='sparkle';s.textContent=['✦','✧','⋆','✨'][i%4];s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*8)+'s';s.style.animationDuration=(6+Math.random()*7)+'s';document.body.appendChild(s);}
+</script>
+<main>
+  <div class="eyebrow">A little universe made just for you</div>
+  <div class="moon-wrap"><div class="moon"></div></div>
+  <h1>Happy Birthday,<br><span class="name">Zainab</span> ✨</h1>
+  <div class="subtitle">To my chosen sister, my secret keeper<br>and one of the loveliest surprises college gave me. 🤍</div>
+  <button class="button" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your little birthday universe ✨</button>
+
+  <section class="card">
+    <h2>For the girl who loves the moon & the sea 🌙</h2>
+    <p>Some people enter our lives as classmates and quietly become family. You became one of my safest places — the person I can share my secrets, silly thoughts and countless laughs with.</p>
+    <p>I hope your new year feels like a peaceful night by the ocean: beautiful, full of wonder, and lit by a thousand little reasons to smile.</p>
+    <div class="divider">✧ ✦ ✧</div>
+    <div class="poem">
+      May the moon save its softest glow for you,<br>
+      May the ocean bring dreams that come true.<br>
+      May every wave carry worries away,<br>
+      And bring you a thousand bright reasons to stay<br>
+      Hopeful, fearless, and wonderfully you. 🤍
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>A tiny promise from your sister 💌</h2>
+    <p>May we always have stories to share, secrets to keep, silly things to laugh about and beautiful memories waiting to happen. Even when life gets busy and our paths get different, I hope this bond always finds its way back to us.</p>
+    <p><em>Not sisters by blood, but sisters by heart.</em></p>
+  </section>
+
+  <section class="card" id="letter">
+    <h2>Your birthday letter is waiting… 🎀</h2>
+    <p>There is one more little message, made only for you.</p>
+    <button class="button" onclick="document.getElementById('message').classList.add('show');this.style.display='none'">✨ Reveal my wish ✨</button>
+    <div class="hidden-letter" id="message">
+      <div class="divider">✦ 🌙 ✦</div>
+      <p>Zainab, I hope you never forget how loved, valued and special you are. May Allah bless you with happiness, health, success, peace and everything your heart quietly wishes for. May your smile stay bright and your dreams find their way to you. Ameen. 🤲</p>
+      <p class="poem">Keep shining like the moon, Zainab.<br>Keep dreaming like the ocean is endless.<br>And never stop being the beautiful soul you are. ✨</p>
+      <h2>Happy Birthday, my forever moon girl! 🤍</h2>
+      <p>With love, your chosen sister. 🫂</p>
+    </div>
+  </section>
+
+  <div class="ocean"><div class="reflection"></div><div class="wave"></div><div class="wave two"></div></div>
+  <footer>MADE WITH SPARKLES, MOONLIGHT & LOTS OF LOVE · FOR ZAINAB</footer>
+</main>
+</body>
+</html>
